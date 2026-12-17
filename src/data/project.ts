@@ -7,6 +7,8 @@ export const PROJECT_STATUS: Record<ProjectStatus, string> = {
 	building: "Building",
 	shipped: "Shipped",
 	ongoing: "Ongoing",
+	experiment: "Experiment",
+	contributed: "Contributed",
 };
 
 /** filter out draft entries based on the environment (mirrors getAllPosts) */

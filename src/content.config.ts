@@ -82,7 +82,9 @@ const project = defineCollection({
 	loader: glob({ base: "./src/content/project", pattern: "**/*.{md,mdx}" }),
 	schema: baseSchema.extend({
 		description: z.string(), // one line, shows on the index and the home list
-		status: z.enum(["building", "shipped", "ongoing"]).default("building"),
+		status: z
+			.enum(["building", "shipped", "ongoing", "experiment", "contributed"])
+			.default("building"),
 		repo: z.url().optional(),
 		link: z.url().optional(), // live site, if there is one
 		stack: z.array(z.string()).default([]), // display only, not the site's tag system
