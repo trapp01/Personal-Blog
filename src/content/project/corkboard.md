@@ -8,18 +8,14 @@ publishDate: "2026-11-16"
 draft: false
 ---
 
-Say I'm halfway through fixing a bug with Claude Code and I want to pick it up in a fresh session tomorrow. How much of that conversation am I going to have to repeat?
+A kanban board you host yourself, built so coding agents like Claude Code can keep it up to date while they work.
 
-The experiment with Corkboard was to see how close I could get to just saying "pick up WEB-6" and leaving it at that.
+The problem I wanted to solve was context between sessions. If I'm halfway through a bug with Claude Code and come back to it the next day, the new session knows nothing about it. I wanted to be able to say "pick up WEB-6" and have that be enough.
+
+So a card holds everything a session needs to start cold: a description, a checklist, links, comments and its history. The server talks to agents over MCP, and one call returns the whole card as a single Markdown document. The agent moves the card to In progress, ticks the checklist as it goes, links the pull request and leaves a comment when it stops. I can watch the cards move in the app while it works.
 
 ![Corkboard showing a web app project with a checkout bug in progress, one of three checklist items done and a link on the card.](./corkboard.png)
 
-It's a kanban board you can run on your own computer. Take WEB-6, the checkout bug on the demo board above. The card says _In progress_. Open it up and you find out the cart disappears after 30 minutes, the bug's already been reproduced and there's a comment explaining that the session never gets refreshed while the tab is in the background.
+It runs as one container on a homelab, or as a desktop app that runs the server on your own computer. Every device keeps a full copy of the boards, so it works offline, and 2 devices can change the same card without overwriting each other.
 
-Claude Code can read all of that in one go through MCP, the interface it uses to talk to Corkboard. It can check things off as it goes, link a pull request and leave a comment for the next session. I can follow along in the app while it's working.
-
-I started Corkboard a day after [Looseleaf](/projects/looseleaf/) and borrowed a good chunk of the code that stores and syncs the notes. Then I added a way to link a card to a page in Looseleaf so there'd be somewhere to put the longer write-ups.
-
-Two days in, I'd gone the other way and put a board inside Looseleaf. A card there is just a notebook page, and the checkboxes on the page are its checklist.
-
-I've more or less shelved Corkboard as a standalone app. There's an importer in Looseleaf now that can bring a whole board over, right down to the card numbers. You can still ask for WEB-6.
+It's an experiment because it didn't last as its own app. I built it a day after [Looseleaf](/projects/looseleaf/) on the same storage and sync code, with a way to link a card to a notebook page for the longer write-ups. Two days later it made more sense to put the board inside Looseleaf, where a card is just a page and its checklist is the page's to-do lines. Looseleaf can import a Corkboard board with its card numbers, so WEB-6 is still WEB-6.

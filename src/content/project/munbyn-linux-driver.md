@@ -8,16 +8,12 @@ publishDate: "2026-11-26"
 draft: false
 ---
 
-The test for this one was a 4 × 6 label printed from Firefox on Linux Mint.
+A Linux driver for Munbyn's ITPP941 thermal label printers.
 
-Munbyn had a Mac driver for the ITPP941 label printer and I couldn't find a Linux one on their site. The Mac driver did give me a way to check my work, though. If I sent the same page through both drivers, I could compare what came out byte for byte.
+At work we set up a Linux machine for a warehouse manager, and I wanted to use it with our Munbyn label printer. Munbyn's driver page has nothing for Linux on that printer, so I wrote one.
 
-Luckily, the printing system on Linux, CUPS, does most of the work. It hands my code a picture of the page in shades of grey. For each dot on the label the printer can either heat it up or leave it alone.
+Printing on Linux goes through CUPS, which does most of the work. It turns each page into a grey image at the printer's resolution and hands it to a filter. The filter turns that image into the printer's own commands, which for this printer is TSPL. Mine is about 200 lines of C.
 
-So where do you draw the line? On a scale from 0 to 255, the Mac driver prints 200 as black and leaves 201 white. Good luck telling those two shades apart by eye.
+Munbyn's Mac driver was the reference. I sent the same page through both and compared the output byte for byte, across all 4 rotations, every label type, and darkness, speed and offset changes. At 203 dpi they're identical. That's also how I found where it draws the line between black and white: a grey of 200 out of 255 prints and 201 doesn't.
 
-The whole filter is about 200 lines of C. I tried all 4 rotations and varied the speed, darkness and type of label. On the 203 dpi version, every byte matched.
-
-And the 4 × 6 came out of an actual ITPP941B on Linux Mint, both from the command line and from Firefox.
-
-There are [packages for Intel, AMD and ARM machines](https://github.com/trapp01/munbyn-linux-driver/releases/latest). I've included settings for the 300 dpi printer too, but I haven't tested that one.
+It's printed 4 × 6 labels on a real ITPP941B from Linux Mint, from the command line and from Firefox. There are [packages for Intel, AMD and ARM machines](https://github.com/trapp01/munbyn-linux-driver/releases/latest) and a Makefile for other distros. The 300 dpi model has settings, but I haven't tested it.

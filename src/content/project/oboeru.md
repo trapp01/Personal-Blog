@@ -10,18 +10,16 @@ publishDate: "2026-11-14"
 draft: false
 ---
 
-The Japanese word for weekend is 週末, pronounced _shūmatsu_. One of the flashcards in Oboeru asks you to picture yourself out on the balcony every weekend beating the dust out of your shoe mats.
+Flashcards and drills for studying Japanese. Every card can explain itself with a spoken clip, an example sentence you can take apart word by word and a mnemonic for how the word sounds.
 
-If that sounds a little ridiculous, try forgetting it.
-
-I built Oboeru to study Japanese as I work my way through _Genki_. I can check off the chapters I've covered, pull 20 words from across those chapters and run through them on my phone. If I miss one, it comes back a few cards later. There's no streak to keep up with and nothing piling up if I take a few days off.
-
-Say I get 週末 right. I flip the card over and there's a sentence underneath it, 週末はよくカフェへ行きます。I know what the first word means. What about the rest of it?
+I built it to get through _Genki_, the textbook I'm learning from. A textbook gives you a word list and a page of drills per chapter, and both are easy to put off. I wanted to tick the chapters I've covered, run through 20 words on my phone and have each card explain itself at the moment I miss it.
 
 ![The weekend flashcard in Oboeru. Tapping 行きます in the example sentence brings up 行く, the dictionary form of the verb to go.](./oboeru.png)
 
-I can tap 行きます and see that it comes from 行く, _to go_. I can do the same with the little particles between the words or listen to the whole thing. The sentence means "I often go to cafes on weekends." The shoe mats are one tab over, once I've had a shot at remembering the word on my own.
+The card asks first and explains after. Under the answer is an example sentence where you can tap any word or particle to see what it means there, and a conjugated verb shows its dictionary form. The mnemonics use the keyword method. 週末 (_shūmatsu_, weekend) sounds like "shoe mats", so you picture beating the dust out of your shoe mats every weekend. The research behind that method says a hint shown before you try to remember hurts, so the mnemonic sits one tab over instead of on the front.
 
-Then there's the problem of being able to read a sentence perfectly well and having absolutely no idea how to put it together myself. The practice drills start me off rearranging tiles, then have me fill in the particles, and eventually I have to type the answer or say it out loud.
+There's no schedule. Nothing is due tomorrow and there's no streak to keep up. A word you miss comes back a few cards later, and one you get right sits out until everything else has come up.
 
-I still use my own copy with the material from the textbook. The [version you can try](https://trapp01.github.io/Oboeru/) has its own deck of 632 words across 12 topics. Claude wrote the examples, mnemonics and drills for that deck, and VOICEVOX does the audio. I've spot-checked the material, but it hasn't had a native speaker go through it.
+The Practice tab drills one grammar pattern at a time. A sentence starts as tiles to put in order, comes back with the particles missing, and ends as a blank box you type or say the answer into.
+
+My own copy has the textbook's word lists and exercises, which aren't mine to share. The [public version](https://trapp01.github.io/Oboeru/) is the same app with its own deck of 632 words across 12 topics. Claude wrote that deck's sentences, mnemonics and drills, and VOICEVOX does the audio. I've spot-checked it, but no native speaker has gone through it yet.

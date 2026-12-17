@@ -8,16 +8,14 @@ publishDate: "2026-11-25"
 draft: false
 ---
 
-My dad sells prints of his photography on Etsy. One of the problems with selling a photograph online is giving someone a sense of how big a 24 × 36 print is going to look above their couch.
+A desktop app for my dad that turns one of his photographs into a draft Etsy listing: room mockups at true scale, a size guide, prices and a first pass at the title, description and tags.
 
-So I built him an app.
+Dad sells prints of his photography on Etsy, on paper, metal and acrylic. Each listing needs photos that show a buyer how big a print will look on a wall, and he was putting those together by hand. I wanted him to be able to pick a photo and get most of the listing done in one place.
 
-The couch in one of the mockups is 90 inches wide. That gives me a ruler. A print that's 36 inches across should take up 40% of the width of the couch. Go up to a 40 × 60 and all of a sudden the same photograph takes up two thirds of it. You can get a pretty good idea of which one you'd want on your wall just flipping back and forth between the two.
+The rooms are drawn at true scale. Each one has a scale measured off furniture of a known size, like a 90 inch couch, so a 24 × 36 print shows up at the size a 24 × 36 would actually be on that wall. Flip between sizes and you can see which one you'd want. The size guide comes from the same table, with each size outlined on a wall.
 
-The close-ups were a little trickier. Say you're looking at an acrylic print on an angle. You can actually see the photo again through the edges of the acrylic. So for some of those mockups the app draws the same photo 3 times, once across the face and once along each of the two visible edges. Each copy gets stretched to fit its own little piece of the picture.
+Some mockups are close-up scenes with a blank panel, like an acrylic print shot on an angle. The app bends the photo onto the panel's corners and lets the scene's lighting darken it, so the reflections and shadows stay.
 
-Originally Dad could pick the rooms he liked, put the pictures in order and save them to a folder. At that point he still had to go to Etsy and put the listing together.
+The last screen builds the listing. The app picks the price table that matches the photo's proportions and sets one option per size and material. Claude writes a first pass at the title, the description of the photo and 13 tags. Everything goes to Etsy as a draft, and Dad publishes it himself.
 
-Now he can do most of that in the app too. It uses the proportions of the photo to pull up the right sizes and prices for paper, metal and acrylic, then draws the size guide from that same table. He can have Claude write a first pass at the title, description and tags from the photo.
-
-Everything goes over to Etsy as a draft. Dad gets the last word on what goes up in his shop.
+It runs on his Windows PC and updates itself whenever I push a fix. The repo stays private because the room mockups are purchased images whose licences don't allow sharing them.

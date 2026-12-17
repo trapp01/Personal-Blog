@@ -9,18 +9,18 @@ publishDate: "2026-11-15"
 draft: false
 ---
 
-If you want to put a table beside a paragraph in OneNote, you click beside the paragraph and put a table there. You can draw a circle around one of the numbers and scribble a question in the margin. It's a small thing until you try taking notes somewhere else.
+A notebook app laid out like OneNote that you host yourself. Notebooks, sections and pages, and a freeform page where you can click anywhere and start typing.
 
-Looseleaf is the notebook app I built and still use. It keeps that freeform page, along with OneNote's notebooks and sections, and I can run the whole thing on my [homelab](/projects/homelab/).
+I wanted my notes on my own [homelab](/projects/homelab/), and the thing I couldn't give up from OneNote was that freeform page. If you want a table beside a paragraph in OneNote, you click beside it and put one there. Most notes apps give you one column of text.
 
 ![A backup plan in Looseleaf with a checklist on the left, a table beside it and a question circled in red.](./looseleaf.png)
 
-The minute you build yourself a new notes app you've got a problem. All your notes are in the old one.
+A new notes app is only useful if your notes are in it, so Looseleaf imports OneNote's `.one` files. The reader is written from the file format specs Microsoft publishes and keeps things where they were on the page, so the table beside the paragraph stays beside it. Handwriting doesn't come over yet.
 
-Looseleaf can read the `.one` files in a OneNote backup. It even figures out where on the page to put things, so the table beside the paragraph stays beside it. There are still some gaps. You can draw in Looseleaf, for example, but the importer can't bring over your old handwriting.
+I also wanted to be able to leave. The server keeps a Markdown copy of every page in a folder, updated a few seconds after each edit, so the notes can be read in any text editor without Looseleaf. You can export to HTML, Markdown, plain text, JSON or PDF as well.
 
-Going the other way was important to me too. The server keeps a folder with a Markdown copy of every page and updates it a few seconds after an edit. If I decide to give up on this project in a year, I can still open that folder in any text editor and read my notes.
+Each device keeps a full copy of the notes and syncs with the server through Yjs. It works offline, and edits made on 2 devices at once get merged instead of overwritten. It runs in a browser, as a desktop app and on a phone screen.
 
-The copies I actually edit live on my devices. If I add a couple of lines on my phone and change something else on my laptop while they're both offline, Yjs merges the edits when they reconnect.
+Claude Code can read and add to it over MCP. It can search notes, add pages and keep a notebook's board, which is what [Corkboard](/projects/corkboard/) turned into. It never deletes anything. A to-do line on a page can become a card on the board, and the line turns into a link to that card.
 
-There's also a bit of [Corkboard](/projects/corkboard/) in here now. I can turn a to-do in the middle of a page into a card on the notebook's board. The line becomes a link to the card, right where I wrote it, with all the context for why I wanted to do it in the first place.
+I use it every day. It's still an early release, and the repo has a list of every OneNote feature and whether it's built yet.
