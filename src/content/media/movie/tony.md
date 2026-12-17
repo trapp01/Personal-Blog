@@ -2,7 +2,6 @@
 title: Tony
 type: movie
 creator: Matt Johnson
-rating: 4
 status: finished
 publishDate: "2026-08-22"
 description: In a couple of years Matt Johnson is going to be a household name.

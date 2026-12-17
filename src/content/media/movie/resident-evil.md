@@ -2,7 +2,6 @@
 title: Resident Evil
 type: movie
 creator: Zach Cregger
-rating: 4.5
 status: finished
 publishDate: "2026-09-19"
 description: I've never seen something so accurately capture the feeling of playing a horror video game.

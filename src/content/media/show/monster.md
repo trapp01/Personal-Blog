@@ -2,7 +2,6 @@
 title: Monster
 type: show
 creator: Naoki Urasawa
-rating: 4
 status: finished
 publishDate: "2026-07-30"
 description: The world built here is great.

@@ -2,7 +2,6 @@
 title: Cowboy Bebop
 type: show
 creator: Shinichirō Watanabe
-rating: 5
 status: finished
 publishDate: "2026-07-22"
 description: Overflowing with creativity.

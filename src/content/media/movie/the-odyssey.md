@@ -2,7 +2,6 @@
 title: The Odyssey
 type: movie
 creator: Christopher Nolan
-rating: 5
 status: finished
 publishDate: "2026-07-22"
 description: Electric from start to finish.

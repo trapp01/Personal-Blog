@@ -55,7 +55,6 @@ const media = defineCollection({
 			// shared across every media type
 			type: z.enum(["music", "movie", "show", "game", "book"]),
 			creator: z.string(), // artist / director / author / studio
-			rating: z.number().min(0).max(5).multipleOf(0.5),
 			status: z.enum(["now", "finished", "backlog"]).default("finished"),
 			description: z.string().optional(),
 			coverImage: z

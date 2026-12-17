@@ -3,7 +3,6 @@ import { Image } from "astro:assets";
 import { render } from "astro:content";
 import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
 import FormattedDate from "@/components/FormattedDate.astro";
-import Rating from "@/components/media/Rating.astro";
 import SpotifyEmbed from "@/components/media/SpotifyEmbed.astro";
 import { getAllMedia, getCoverShape, MEDIA_TYPES, type MediaType } from "@/data/media";
 import PageLayout from "@/layouts/Base.astro";
@@ -27,7 +26,6 @@ const {
 	description,
 	link,
 	publishDate,
-	rating,
 	releaseYear,
 	spotifyUrl,
 	title,
@@ -77,7 +75,6 @@ const linkVerb: Record<MediaType, string> = {
 			<span class="text-muted text-xs font-semibold tracking-wide uppercase">
 				{MEDIA_TYPES[type].label}
 			</span>
-			<Rating rating={rating} />
 			<FormattedDate class="font-semibold" date={publishDate} dateTimeOptions={dateTimeOptions} />
 		</div>
 		{

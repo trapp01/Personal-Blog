@@ -23,16 +23,6 @@ const chipClass =
 				))
 			}
 		</div>
-		<label class="text-muted ms-auto flex items-center gap-2 text-sm">
-			Sort
-			<select
-				data-sort-control
-				class="border-global-text/15 bg-global-bg cursor-pointer rounded border px-2 py-1"
-			>
-				<option value="recent">Recent</option>
-				<option value="rating">Top rated</option>
-			</select>
-		</label>
 	</div>
 	<div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4" data-media-grid role="list">
 		<slot />
@@ -45,7 +35,6 @@ const chipClass =
 			const grid = this.querySelector<HTMLElement>("[data-media-grid]");
 			if (!grid) return;
 			const chips = Array.from(this.querySelectorAll<HTMLButtonElement>("[data-filter]"));
-			const sortControl = this.querySelector<HTMLSelectElement>("[data-sort-control]");
 			const cards = Array.from(grid.querySelectorAll<HTMLElement>(".media-card"));
 
 			let activeType = "all";
@@ -56,17 +45,6 @@ const chipClass =
 				}
 			};
 
-			const applySort = (mode: string) => {
-				const sorted = [...cards].sort((a, b) => {
-					if (mode === "rating") {
-						const byRating = Number(b.dataset.rating) - Number(a.dataset.rating);
-						if (byRating !== 0) return byRating;
-					}
-					return Number(b.dataset.date) - Number(a.dataset.date);
-				});
-				for (const card of sorted) grid.append(card); // re-append in order, preserves hidden state
-			};
-
 			for (const chip of chips) {
 				chip.addEventListener("click", () => {
 					activeType = chip.dataset.filter ?? "all";
@@ -74,8 +52,6 @@ const chipClass =
 					applyFilter();
 				});
 			}
-
-			sortControl?.addEventListener("change", () => applySort(sortControl.value));
 		}
 	}
 
