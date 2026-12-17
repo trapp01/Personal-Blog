@@ -5,6 +5,7 @@ status: shipped
 repo: https://github.com/trapp01/Long-Distance-Wrapped
 link: https://demo.longdistancewrapped.com
 stack: ["TypeScript", "React", "Tailwind", "motion", "DuckDB"]
+order: 5
 publishDate: "2026-07-25"
 draft: false
 ---
