@@ -1,31 +1,85 @@
 ---
-title: Using Claude Code to learn a job nobody documented
+title: Teaching AI My New Job
 description: The bottleneck in learning a new role is information recall. Agentic AI doesn't have that problem.
 publishDate: "2026-12-16"
 tags: ["ai", "work"]
 draft: false
 ---
 
-Working at a startup, I've gotten used to taking on responsibilities way outside my scope. And the way I learn a new role is pretty much always the same. First I gather as much information and precedent as I can, which is always a challenge because nothing is ever neatly documented. People at small companies don't have time to keep documentation up to date, so the information is scattered across Google Drive, half written down in Slack, or only living in someone's head. So I shadow and ask a million questions. Then I get in there as fast as possible and start making mistakes, checking my notes whenever something comes up and asking more questions when I get it wrong. Eventually the task becomes muscle memory and I don't need the notes anymore.
+A customer brought up a billing policy today that I'd never heard of. Normally, I'd have to ask my boss about it. Instead, I asked Claude, and it dug up a Slack conversation from a couple of months ago where we'd discussed that exact policy with the customer.
 
-But that takes time. Time I don't always have.
+It was the kind of thing I never would have thought to ask about during onboarding. And considering I'm a software developer who only recently took on accounts receivable and a handful of other finance responsibilities, there's probably a lot more I don't know to ask about yet.
 
-When I got handed A/R and a bunch of other finance tasks, I had to get comfortable with them on short notice while still doing my job as a software developer. So I tried something different. I've been using Claude Code and other agentic AI tools daily for over a year, and I wanted to see how they could help me outside of software.
+That's been one of the more interesting parts of an experiment I've been running over the last few days.
 
-The bottleneck in learning a new role, especially one that isn't well documented, is information recall. It's the frantic search through your notes trying to answer "what do I do in this specific situation?" A lot of the time you can't even find the answer. You didn't think to ask about that situation, or the last time it came up was years ago.
+## Learning a new role
 
-Agentic AI doesn't have that problem. If it knows where to look, it can recall information going all the way back to the beginning of the company. So my plan was to get everything important about the role collected in one place that any session could reference. Not just the processes, but when to do things, what time to do them, and how to handle the weird cases. Basically a central repository for everything about the job.
+Working at a startup, I've gotten used to taking on responsibilities way outside my scope. My approach to learning a new role has always been pretty much the same. Shadow someone, ask a million questions, take as many notes as possible, and then get in there and start making mistakes. Eventually, I develop enough muscle memory that I don't need the notes anymore.
 
-I set a session loose gathering information for as many situations as possible. I pointed it at Slack, my Gmail, the Google Drive documents and folder of scripts I'd been given, and the recordings of my onboarding meetings with the person I was taking over from. Of course it didn't catch everything right away. For some situations it kept saying the answer was inconclusive and handing me a list of things to ask my boss, even though I knew the answer was out there somewhere. So I kept pushing it to check different places, or to recheck places it had already looked when I knew the answer was in there. Eventually I couldn't think of a question it hadn't covered. The end product was a folder in Confluence with a documentation page for every part of the role.
+The problem is that a lot of what you need to know about a role was never formally documented in the first place. It's scattered across Google Drive, buried in Slack conversations, or living in someone's head.
 
-That was only one piece of the puzzle though. Now I wanted it to help with the day-to-day. There are a lot of random things to remember. On this day you generate this report, this merchant needs something done a different way, and so on. And there are so many emails to keep track of! Failed payment emails to resolve, follow-ups on certain situations, invoice disputes. It was making my head spin. But any issue I haven't addressed yet is easy to track through unanswered emails or Slack billing channel messages without a checkmark, so I knew the AI could recognize what was still left to be done.
+And even if you take great notes during onboarding, you're only documenting the situations you know to ask about.
 
-So I built a skill called billing-morning. (A skill in Claude Code is basically a saved set of instructions it can run on demand.) It runs me through everything pressing I have to do that day, and it pulls in the Confluence docs so it knows the overall schedule and policies. Say I run billing-morning on a Monday. It'll bring up the emails I haven't answered, the emails I should be following up on, and the weekly reports I need to run, all with step-by-step guides for how to address each task. It takes that central knowledge repository and applies it to what I actually have to do today.
+When I was handed the finance responsibilities, I had to get comfortable with them on short notice while still doing my job as a software developer. I'd been using Claude Code and other agentic AI tools daily for over a year, so I figured I'd try applying some of what I'd learned outside of software.
 
-Now, is it perfect? Hell no. I still have to stay on top of it like crazy, especially with billing disputes. It'll often just give me the steps to fix it in the console instead of first checking whether that action should be taken. For these situations investigation has to come first. But every time I've corrected it and told it these things, it rewrites the skill to better handle how this role works. The next time a similar dispute came up, it made sure to investigate first and give its take on whether the precedent lines up with accepting or denying the claim.
+I couldn't give myself years of experience in a few days. But I could make the knowledge accumulated over those years a lot easier to access.
 
-It doesn't have to be perfect though. It just had to make this role a lot less overwhelming, and it's taken care of that information recall problem. Now when I'm not sure how to do something, I ask it instead of digging through a pile of notes. When someone brings up a policy I've never heard of, I can check whether there's actually precedent for it. That happened today. It found Slack messages from a couple months ago about a policy we had with a certain customer. Exactly the kind of thing I never would have thought to ask about during onboarding. It made writing the email a hell of a lot easier and kept me from pestering my boss about it.
+## Building the documentation I wish I'd been given
 
-The other half is keeping track of everything, and it hasn't missed a single thing yet. Every report I've scheduled and every email follow-up has come up when it should. The biggest perk is that I don't have to keep an endless to-do list in OneNote or worry about things slipping through the cracks, because it'll keep bugging me until I answer that email or put a checkmark on that Slack message. I'm going to keep tinkering with it and keep a close eye on its answers. But it's only been a couple days since I fully took this on, and I already feel the muscle memory starting to kick in.
+I pointed Claude at everything I had available: Slack, Gmail, Google Drive, the folder of scripts I'd been given, and recordings of my onboarding meetings.
 
-As a side note, Claude Duet officially launched right as I was taking on this role, and it should have been a better version of the workflow I built, with auto texts and reminders and all that. So far I've been disappointed. It keeps missing emails, not updating the task list quickly enough, and going off on tangents about stuff I've already finished. Hopefully I can get it sorted out and into my workflow. Maybe that'll be its own post once I do.
+The goal was to build a reference for the role. Not just how to perform each task, but when to perform it, what exceptions existed, and how we'd handled unusual situations in the past.
+
+It took quite a bit of back and forth. Claude would occasionally tell me there wasn't enough information to answer a question and give me a list of things to ask my boss, even when I knew the answer was somewhere in the sources it had access to. I'd push it to search somewhere else, or go back through something it had already looked at.
+
+Eventually, I had a folder in Confluence with documentation covering the different parts of the role.
+
+What I liked about this approach was that the documentation could draw on more than just my onboarding sessions. A conversation from months ago about a particular merchant's billing arrangement could be just as useful as a formal process document.
+
+Of course, that doesn't mean every old Slack message represents current policy. I still have to exercise judgment about what Claude finds. But having the ability to find that information in the first place is a huge improvement over trying to remember where I might have seen it.
+
+## Figuring out what to do every morning
+
+Knowing how to do something is only half the problem. You also have to remember to do it.
+
+Some reports go out on specific days. Certain merchants have their own billing arrangements. There are failed payments to resolve, emails to follow up on, and invoice disputes to investigate. Trying to keep track of all of this while learning how to actually do it was making my head spin.
+
+I realized that a lot of these responsibilities already left some sort of trace. An unanswered email, a message in the Slack billing channel without a checkmark, or a report that was scheduled to go out that day.
+
+So I built a Claude Code skill called billing-morning. A skill is essentially a saved set of instructions that Claude can run on demand.
+
+When I run it on a Monday morning, it looks through my emails and Slack messages, references the schedules and policies in Confluence, and puts together a list of what I need to address that day, along with instructions for how to handle each task.
+
+Rather than keeping a separate to-do list in OneNote and constantly updating it myself, I'm using the information that already exists across these systems to reconstruct what still needs to be done.
+
+If I haven't answered an email or marked a Slack message as resolved, it'll keep bringing it up.
+
+## Knowing how versus knowing when
+
+Now, is it perfect? Hell no.
+
+Billing disputes in particular exposed a problem with my approach. Claude would often give me perfectly reasonable instructions for resolving a customer's issue in the billing console without first determining whether the customer's claim was valid.
+
+It knew how to make the change. It hadn't established whether we should make it.
+
+I corrected it and had it update the skill to investigate disputes first, looking at the circumstances and how we'd handled similar cases in the past. The next time a similar dispute came up, it investigated before recommending whether to accept or deny the claim.
+
+I found this interesting because it exposed a gap in the instructions I'd given it. Documenting the steps involved in resolving a dispute isn't the same as documenting how to decide whether it should be resolved.
+
+That's something an experienced person might do without even thinking about it, and consequently something that might never make it into a process document.
+
+Every time I run into one of these situations, I have an opportunity to improve the instructions for the next one. I still need to verify its reasoning and make the decisions myself, but at least I'm not starting from scratch every time.
+
+## Am I actually learning the role faster?
+
+It's only been a few days since I fully took on these responsibilities, so it's probably too early to draw any major conclusions.
+
+So far, though, every report I've scheduled and every email follow-up has come up when it should. When I encounter something unfamiliar, I can usually get pointed in the right direction without digging through a pile of notes or bothering my boss.
+
+I'm also curious whether this will genuinely accelerate my learning or whether I'll just become accustomed to having Claude around. There's a difference between being good at a job and having a good set of instructions for it.
+
+But I can already feel some of that muscle memory starting to kick in. And I think part of that is because I'm spending less time trying to remember what I'm supposed to be doing and more time actually doing it.
+
+I still have to learn the role. That hasn't changed.
+
+It's just become a hell of a lot less overwhelming.
