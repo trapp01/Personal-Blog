@@ -4,6 +4,7 @@ description: A self-hosted notebook with freeform pages, OneNote imports and a M
 status: ongoing
 repo: https://github.com/trapp01/Looseleaf
 stack: ["TypeScript", "React", "Electron", "Yjs", "Tiptap"]
+order: 1
 publishDate: "2026-11-15"
 draft: false
 ---

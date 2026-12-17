@@ -4,6 +4,7 @@ description: A Linux driver for Munbyn thermal label printers, tested against th
 status: shipped
 repo: https://github.com/trapp01/munbyn-linux-driver
 stack: ["C", "CUPS", "Linux", "TSPL"]
+order: 5
 publishDate: "2026-11-26"
 draft: false
 ---

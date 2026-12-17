@@ -20,7 +20,7 @@ const latestPosts = (await getAllPosts())
 	.sort(collectionDateSort)
 	.slice(0, MAX_POSTS) as CollectionEntry<"post">[];
 
-const latestProjects = (await getAllProjects()).sort(collectionDateSort).slice(0, MAX_PROJECTS);
+const latestProjects = (await getAllProjects()).slice(0, MAX_PROJECTS);
 
 const latestReviews = (await getAllMedia()).sort(collectionDateSort).slice(0, MAX_REVIEWS);
 

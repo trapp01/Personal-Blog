@@ -3,6 +3,7 @@ title: Mockup Maker
 description: A desktop app I built for my dad that turns a photograph into a draft Etsy listing with room mockups and a size guide.
 status: ongoing
 stack: ["Python", "Pillow", "NumPy", "Flask", "Etsy API"]
+order: 3
 publishDate: "2026-11-25"
 draft: false
 ---

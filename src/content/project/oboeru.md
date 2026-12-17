@@ -5,6 +5,7 @@ status: ongoing
 repo: https://github.com/trapp01/Oboeru
 link: https://trapp01.github.io/Oboeru/
 stack: ["JavaScript", "VOICEVOX", "Cloudflare Workers"]
+order: 2
 publishDate: "2026-11-14"
 draft: false
 ---

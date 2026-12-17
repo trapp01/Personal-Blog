@@ -3,6 +3,7 @@ title: NeuroPawn Firmware Updater
 description: A firmware updater for NeuroPawn's Knight EEG board that can recover from an interrupted install.
 status: contributed
 stack: ["TypeScript", "Electron", "C++", "PlatformIO"]
+order: 4
 publishDate: "2026-11-12"
 draft: false
 ---

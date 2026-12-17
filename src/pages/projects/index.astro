@@ -1,9 +1,8 @@
 ---
 import { getAllProjects, PROJECT_STATUS } from "@/data/project";
 import PageLayout from "@/layouts/Base.astro";
-import { collectionDateSort } from "@/utils/date";
 
-const projects = (await getAllProjects()).sort(collectionDateSort);
+const projects = await getAllProjects();
 
 const meta = {
 	description: "Things I've built, and where each one actually stands.",

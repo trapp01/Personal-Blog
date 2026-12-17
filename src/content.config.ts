@@ -88,6 +88,8 @@ const project = defineCollection({
 		repo: z.url().optional(),
 		link: z.url().optional(), // live site, if there is one
 		stack: z.array(z.string()).default([]), // display only, not the site's tag system
+		// pins the project to the top of the lists, lowest first; unpinned ones follow by date
+		order: z.number().int().positive().optional(),
 		// when I started it. Sort key only, never rendered.
 		publishDate: z
 			.string()
