@@ -1,6 +1,6 @@
 ---
 title: Teaching AI My New Job
-description: The bottleneck in learning a new role is information recall. Agentic AI doesn't have that problem.
+description: What I learned from using AI to navigate a new role, uncover institutional knowledge, and figure out what experience alone can teach you.
 publishDate: "2026-12-16"
 tags: ["ai", "work"]
 draft: false
